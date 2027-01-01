@@ -1,0 +1,50 @@
+.admin-login-page .login-visual {
+  background-position: center 58%;
+}
+
+.admin-card {
+  border-top-color: #ffc933;
+}
+
+.authenticator-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.authenticator-label label {
+  margin: 0;
+}
+
+.authenticator-icon {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #0b1f13;
+  color: #ffc933;
+}
+
+.authenticator-icon svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.auth-code-wrap input {
+  letter-spacing: .22em;
+  text-align: center;
+  font-weight: 600;
+}
+
+@media (max-width: 520px) {
+  .admin-visual-content h1 {
+    font-size: 28px;
+  }
+}

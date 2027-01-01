@@ -1,0 +1,210 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=Barlow:wght@400;600&display=swap");
+
+:root {
+  --hero-yellow: #f2b705;
+  --hero-yellow-hover: #ffc933;
+  --hero-forest: #0b1f13;
+  --hero-off-white: #f7f5ee;
+  --hero-charcoal: #16181a;
+}
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  height: 900px;
+  max-height: 100vh;
+  overflow: hidden;
+  background-color: #0b1f13;
+  background-image: url("/Mahindra%20Tractor%20at%20Golden%20Hour.png");
+  background-size: cover;
+  background-position: center 58%;
+  background-repeat: no-repeat;
+  color: #fff;
+  isolation: isolate;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 76% 42%, rgba(242,183,5,.18), transparent 34%),
+    linear-gradient(90deg, rgba(11,31,19,.98) 0%, rgba(11,31,19,.92) 27%, rgba(11,31,19,.58) 52%, rgba(11,31,19,.12) 78%, rgba(11,31,19,.28) 100%),
+    linear-gradient(0deg, rgba(11,31,19,.92) 0%, rgba(11,31,19,.18) 43%, rgba(11,31,19,.22) 100%);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 3;
+  width: 630px;
+  margin-left: clamp(24px, 6.67vw, 96px);
+  padding-top: 235px;
+}
+
+.hero-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: var(--hero-yellow-hover);
+  font: 600 13px/1 "Barlow", sans-serif;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+}
+
+.hero-eyebrow span {
+  width: 44px;
+  height: 2px;
+  background: var(--hero-yellow);
+}
+
+.hero-title {
+  margin: 26px 0 22px;
+  font: 800 104px/.92 "Barlow Condensed", sans-serif;
+  letter-spacing: .01em;
+  text-transform: uppercase;
+}
+
+.hero-copy {
+  width: 590px;
+  margin: 0;
+  color: rgba(255,255,255,.82);
+  font: 400 20px/32px "Barlow", sans-serif;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.hero-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 174px;
+  height: 48px;
+  border-radius: 4px;
+  font: 600 15px/1 "Barlow", sans-serif;
+  letter-spacing: .08em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.hero-button-farmer {
+  width: 360px;
+  min-width: 360px;
+  border: 1.5px solid rgba(255,255,255,.7);
+  background: transparent;
+  color: #fff;
+}
+
+.hero-button:focus-visible {
+  outline: 2px solid var(--hero-yellow-hover);
+  outline-offset: 3px;
+}
+
+.scroll-cue {
+  position: absolute;
+  z-index: 3;
+  bottom: 26px;
+  left: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: rgba(255,255,255,.72);
+  font: 600 10px/1 "Barlow", sans-serif;
+  letter-spacing: .22em;
+  transform: translateX(-50%);
+}
+
+.scroll-cue i {
+  display: block;
+  width: 1px;
+  height: 38px;
+  background: linear-gradient(#ffc933, transparent);
+}
+
+@media (max-width: 1024px) {
+  .hero-content {
+    width: 560px;
+    margin-left: 48px;
+    padding-top: 210px;
+  }
+
+  .hero-title {
+    font-size: 78px;
+  }
+
+  .hero-copy {
+    width: 520px;
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 767px) {
+  .hero {
+    height: 100svh;
+    min-height: 760px;
+    max-height: none;
+    background-position: 62% center;
+  }
+
+  .hero-overlay {
+    background:
+      radial-gradient(circle at 72% 60%, rgba(242,183,5,.16), transparent 38%),
+      linear-gradient(180deg, rgba(11,31,19,.98) 0%, rgba(11,31,19,.92) 38%, rgba(11,31,19,.24) 68%, rgba(11,31,19,.82) 100%);
+  }
+
+  .hero-content {
+    width: auto;
+    margin: 0 16px;
+    padding-top: 120px;
+  }
+
+  .hero-eyebrow {
+    gap: 9px;
+    font-size: 10px;
+    letter-spacing: .12em;
+  }
+
+  .hero-eyebrow span {
+    width: 28px;
+  }
+
+  .hero-title {
+    margin: 18px 0 14px;
+    font-size: clamp(44px, 12vw, 58px);
+    line-height: .92;
+  }
+
+  .hero-copy {
+    width: 100%;
+    max-width: 390px;
+    font-size: 15px;
+    line-height: 23px;
+  }
+
+  .hero-buttons {
+    gap: 8px;
+    margin-top: 18px;
+  }
+
+  .hero-button {
+    min-width: 0;
+    width: 50%;
+    height: 44px;
+    padding: 0 10px;
+    font-size: 12px;
+  }
+
+  .hero-button-farmer {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .scroll-cue {
+    display: none;
+  }
+}

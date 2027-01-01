@@ -1,0 +1,314 @@
+.farmer-login-page {
+  position: relative;
+  min-height: 100vh;
+  background: #f7f5ee;
+  color: #16181a;
+}
+
+.login-visual {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  min-height: 100vh;
+  overflow: hidden;
+  background:
+    url("/Mahindra%20Tractor%20Plowing%20at%20Sunset.png") center 58% / cover no-repeat;
+}
+
+.login-visual-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 72% 42%, rgba(242,183,5,.18), transparent 34%),
+    linear-gradient(135deg, rgba(11,31,19,.78), rgba(11,31,19,.28) 58%, rgba(11,31,19,.62));
+}
+
+.login-visual-content {
+  position: absolute;
+  z-index: 1;
+  left: clamp(24px, 6vw, 88px);
+  right: 40px;
+  bottom: 72px;
+  color: #fff;
+}
+
+.login-visual-content > span {
+  color: #ffc933;
+  font: 600 11px/1 "Barlow", sans-serif;
+  letter-spacing: .18em;
+}
+
+.login-visual-content h1 {
+  margin: 14px 0 16px;
+  font: 800 clamp(50px, 5.2vw, 78px)/.94 "Barlow Condensed", sans-serif;
+  letter-spacing: .01em;
+  text-transform: uppercase;
+}
+
+.login-visual-content p {
+  max-width: 470px;
+  margin: 0;
+  color: rgba(255,255,255,.78);
+  font: 400 17px/1.55 "Barlow", sans-serif;
+}
+
+.login-panel {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-height: 100vh;
+  padding: 110px clamp(24px, 6vw, 88px) 48px 48px;
+  background: transparent;
+}
+
+.login-card {
+  position: relative;
+  width: min(470px, 100%);
+  padding: 42px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,.55);
+  border-top: 4px solid #f2b705;
+  border-radius: 14px;
+  background: rgba(247,245,238,.76);
+  box-shadow:
+    0 28px 65px -32px rgba(11,31,19,.65),
+    inset 0 1px 0 rgba(255,255,255,.72);
+  backdrop-filter: blur(22px) saturate(135%);
+  -webkit-backdrop-filter: blur(22px) saturate(135%);
+}
+
+.login-card::before {
+  content: "";
+  position: absolute;
+  top: -78px;
+  left: -54px;
+  width: 230px;
+  height: 230px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,201,51,.28), transparent 68%);
+  filter: blur(12px);
+  pointer-events: none;
+}
+
+.login-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.login-back-link {
+  display: inline-block;
+  margin-bottom: 28px;
+  color: #1b4d2e;
+  font: 600 13px/1 "Barlow", sans-serif;
+  text-decoration: none;
+}
+
+.login-heading span {
+  color: #1b4d2e;
+  font: 600 10px/1 "Barlow", sans-serif;
+  letter-spacing: .18em;
+}
+
+.login-heading h2 {
+  margin: 10px 0 8px;
+  color: #0b1f13;
+  font: 800 42px/.95 "Barlow Condensed", sans-serif;
+  text-transform: uppercase;
+}
+
+.login-heading p {
+  margin: 0 0 28px;
+  color: #667068;
+  font: 400 15px/1.5 "Barlow", sans-serif;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-form label {
+  margin: 0 0 8px;
+  color: #0b1f13;
+  font: 600 13px/1 "Barlow", sans-serif;
+}
+
+.input-wrap {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  border: 1.5px solid #ccd3cc;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.input-wrap:focus-within {
+  border-color: #f2b705;
+  box-shadow: 0 0 0 4px rgba(242,183,5,.16);
+}
+
+.input-prefix {
+  padding: 0 12px;
+  color: #1b4d2e;
+  font: 600 15px/1 "Barlow", sans-serif;
+}
+
+.input-wrap input {
+  width: 100%;
+  min-width: 0;
+  padding: 15px 14px;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #16181a;
+  font: 400 15px/1 "Barlow", sans-serif;
+}
+
+.input-wrap input::placeholder {
+  color: #9aa39b;
+}
+
+.password-wrap input {
+  padding-right: 62px;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 8px;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #1b4d2e;
+  cursor: pointer;
+}
+
+.password-toggle svg {
+  width: 19px;
+  height: 19px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.password-toggle:hover {
+  color: #f2b705;
+}
+
+.password-wrap {
+  position: relative;
+}
+
+.login-error,
+.login-message {
+  margin: -8px 0 16px;
+  font: 600 12px/1.35 "Barlow", sans-serif;
+}
+
+.login-error {
+  color: #a32020;
+}
+
+.login-message {
+  color: #1b4d2e;
+}
+
+.login-submit {
+  width: 100%;
+  height: 48px;
+  margin-top: 4px;
+  border: 1.5px solid #f2b705;
+  border-radius: 4px;
+  background: #f2b705;
+  color: #16181a;
+  font: 600 15px/1 "Barlow", sans-serif;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.login-submit:hover {
+  background: #ffc933;
+  border-color: #ffc933;
+  box-shadow: 0 0 22px rgba(242,183,5,.42);
+}
+
+.login-submit:focus-visible,
+.password-toggle:focus-visible,
+.login-back-link:focus-visible {
+  outline: 2px solid #ffc933;
+  outline-offset: 3px;
+}
+
+@media (max-width: 900px) {
+  .farmer-login-page {
+    display: block;
+  }
+
+  .login-visual {
+    position: absolute;
+    inset: 0;
+    min-height: 330px;
+  }
+
+  .login-visual-content {
+    top: 112px;
+    bottom: auto;
+    left: 24px;
+    right: 24px;
+    bottom: 34px;
+  }
+
+  .login-visual-content h1 {
+    font-size: 48px;
+  }
+
+  .login-panel {
+    display: block;
+    min-height: auto;
+    padding: 330px 24px 64px;
+  }
+
+  .login-card {
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 520px) {
+  .login-visual {
+    min-height: 270px;
+    background-position: 62% center;
+  }
+
+  .login-visual-content {
+    top: 102px;
+    bottom: auto;
+  }
+
+  .login-visual-content h1 {
+    font-size: 30px;
+  }
+
+  .login-visual-content p {
+    font-size: 14px;
+  }
+
+  .login-panel {
+    padding: 255px 16px 48px;
+  }
+
+  .login-card {
+    padding: 28px 22px;
+  }
+
+  .login-heading h2 {
+    font-size: 36px;
+  }
+}
